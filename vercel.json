@@ -3,10 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/home", "destination": "/index.html" },
-    { "source": "/services", "destination": "/services.html" },
-    { "source": "/projects", "destination": "/projects.html" },
-    { "source": "/news", "destination": "/news.html" },
-    { "source": "/contact", "destination": "/contact.html" }
+    { "source": "/home", "destination": "/index" },
+    { "source": "/project", "destination": "/projects" }
   ]
 }
