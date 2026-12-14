@@ -1,145 +1,179 @@
+
 /* ==========================================================================
    B&B STUDIO — projects.js
-   --------------------------------------------------------------------------
-   ALL project showcase data lives in this file.
-   To add a project:    copy one { ... } block and fill it in.
-   To edit a project:   change its fields below.
-   To delete a project: remove its whole { ... } block (including commas).
-
-   FIELDS
-     title        { fa, en }   Project name (Persian / English)
-     description  { fa, en }   Short description shown on the card
-     category     { fa, en }   Optional small label above the title
-     tags         [ ... ]      Optional list of technology tags
-     color        string       Card color: "project-color-one" |
-                               "project-color-two" | "project-color-three"
-     symbol       string       Small icon shown on the card top
-     status       string       "completed" | "building" | "preparing" |
-                               "reviewing"  (shown as a badge)
-     link         string       Optional external URL ("" = no link)
-     image        string       Optional image URL/path ("" = colored card)
-     featured     true/false   Show in the homepage preview (max 3 shown)
+   Official Project Showcase
    ========================================================================== */
 
 const PROJECTS = [
 
-  /* 01 — Atlas Planner */
+  /* 01 — B&B DRIVE */
   {
-    title:       { fa: "Atlas Planner", en: "Atlas Planner" },
+    title: { fa: "B&B DRIVE", en: "B&B DRIVE" },
     description: {
-      fa: "برنامه مدیریت برنامه روزانه با رابط گرافیکی مدرن و سبک طراحی Glassmorphism. ساخته‌شده با Python و PySide6.",
+      fa: "بازی رانندگی دوبعدی با فیزیک خودرو، مأموریت‌های متنوع، مسابقات، سیستم آسیب و تعمیر خودرو و قابلیت چندنفره آنلاین. نسخه 0.9 BETA منتشر شده است.",
+      en: "A 2D driving game featuring vehicle physics, missions, racing, vehicle damage and repair systems, and online multiplayer. Version 0.9 BETA is now released."
+    },
+    category: { fa: "بازی‌سازی", en: "Game Development" },
+    tags: ["JavaScript", "HTML5", "CSS", "WebSocket"],
+    color: "project-color-one",
+    symbol: "🚗",
+    status: "reviewing",
+    link: "https://github.com/baard2024/B-B-2D-DRIV/releases/tag/V0.9",
+    image: "",
+    featured: true
+  },
+
+  /* 02 — ORVEX */
+  {
+    title: { fa: "ORVEX", en: "ORVEX" },
+    description: {
+      fa: "پیام‌رسان اجتماعی با تمرکز بر گفتگوهای شخصی و گروهی، جوامع عمومی و خصوصی و مدیریت هوشمند ارتباطات. در حال توسعه با Flutter برای Android و iOS.",
+      en: "A social messaging platform focused on personal and group conversations, public and private communities, and organized communication. Being developed with Flutter for Android and iOS."
+    },
+    category: { fa: "اپلیکیشن موبایل", en: "Mobile Application" },
+    tags: ["Flutter", "Dart", "Android", "iOS"],
+    color: "project-color-two",
+    symbol: "💬",
+    status: "building",
+    link: "",
+    image: "",
+    featured: true
+  },
+
+  /* 03 — CryptoLens */
+  {
+    title: { fa: "CryptoLens", en: "CryptoLens" },
+    description: {
+      fa: "اپلیکیشن اندرویدی آموزش و تمرین بازار ارزهای دیجیتال با دستیار Atlas AI، هشدارهای قیمتی و سیستم معاملات مجازی. نسخه 1.0.0 منتشر شده است.",
+      en: "An Android application for cryptocurrency education and virtual trading, featuring Atlas AI, price alerts and a virtual trading system. Version 1.0.0 is released."
+    },
+    category: { fa: "هوش مصنوعی و مالی", en: "AI & Finance" },
+    tags: ["Android", "Atlas AI", "Crypto", "AI"],
+    color: "project-color-three",
+    symbol: "₿",
+    status: "completed",
+    link: "https://github.com/barmangame/cryptolens/releases/tag/1.0.0",
+    image: "",
+    featured: true
+  },
+
+  /* 04 — Atlas Planner */
+  {
+    title: { fa: "Atlas Planner", en: "Atlas Planner" },
+    description: {
+      fa: "نرم‌افزار مدیریت برنامه روزانه با رابط گرافیکی مدرن و سبک Glassmorphism، توسعه‌یافته با Python و PySide6.",
       en: "A daily planning application with a modern Glassmorphism interface, built with Python and PySide6."
     },
-    category:    { fa: "نرم‌افزار دسکتاپ", en: "Desktop Software" },
-    tags:        ["Python", "PySide6", "UI Design"],
-    color:       "project-color-one",
-    symbol:      "⌘",
-    status:      "completed",
-    link:        "",
-    image:       "",
-    featured:    true
+    category: { fa: "نرم‌افزار دسکتاپ", en: "Desktop Software" },
+    tags: ["Python", "PySide6", "UI Design"],
+    color: "project-color-one",
+    symbol: "⌘",
+    status: "completed",
+    link: "",
+    image: "",
+    featured: false
   },
 
-  /* 02 — WordPress store */
+  /* 05 — WordPress Store */
   {
-    title:       { fa: "فروشگاه اینترنتی وردپرسی", en: "WordPress Online Store" },
+    title: { fa: "فروشگاه اینترنتی وردپرسی", en: "WordPress Online Store" },
     description: {
-      fa: "طراحی و مدیریت یک وب‌سایت فروشگاهی با WordPress و Elementor؛ شامل طراحی صفحات، شخصی‌سازی رابط کاربری، بهینه‌سازی عملکرد و SEO.",
-      en: "Design and management of an online store using WordPress and Elementor, including page design, UI customization, performance optimization and SEO."
+      fa: "طراحی و مدیریت وب‌سایت فروشگاهی با WordPress و Elementor، شامل طراحی صفحات، شخصی‌سازی رابط کاربری و بهینه‌سازی SEO.",
+      en: "An online store built with WordPress and Elementor, including page design, UI customization and SEO optimization."
     },
-    category:    { fa: "طراحی وب‌سایت", en: "Website Design" },
-    tags:        ["WordPress", "Elementor", "SEO"],
-    color:       "project-color-two",
-    symbol:      "✧",
-    status:      "completed",
-    link:        "",
-    image:       "",
-    featured:    false
+    category: { fa: "طراحی وب‌سایت", en: "Website Design" },
+    tags: ["WordPress", "Elementor", "SEO"],
+    color: "project-color-two",
+    symbol: "✧",
+    status: "completed",
+    link: "",
+    image: "",
+    featured: false
   },
 
-  /* 03 — Dental website */
+  /* 06 — Dental Website */
   {
-    title:       { fa: "وب‌سایت خدمات دندانپزشکی", en: "Dental Services Website" },
+    title: { fa: "وب‌سایت خدمات دندانپزشکی", en: "Dental Services Website" },
     description: {
-      fa: "طراحی صفحات وب‌سایت انگلیسی در حوزه دندانپزشکی و خدمات محافظت از دهان و دندان.",
-      en: "Design of English website pages for dental services and oral health care."
+      fa: "طراحی صفحات انگلیسی وب‌سایت در حوزه دندانپزشکی، مراقبت و سلامت دهان و دندان.",
+      en: "English website page design for dental services and oral healthcare."
     },
-    category:    { fa: "طراحی وب", en: "Web Design" },
-    tags:        ["Web Design", "English"],
-    color:       "project-color-three",
-    symbol:      "◈",
-    status:      "completed",
-    link:        "",
-    image:       "",
-    featured:    false
+    category: { fa: "طراحی وب", en: "Web Design" },
+    tags: ["Web Design", "HTML", "English"],
+    color: "project-color-three",
+    symbol: "◈",
+    status: "completed",
+    link: "",
+    image: "",
+    featured: false
   },
 
-  /* 04 — Game development */
+  /* 07 — Game Development */
   {
-    title:       { fa: "پروژه‌های بازی‌سازی", en: "Game Development Projects" },
+    title: { fa: "پروژه‌های بازی‌سازی", en: "Game Development Projects" },
     description: {
-      fa: "تجربه کار با موتورهای بازی‌سازی Unreal Engine و Godot با هدف یادگیری و توسعه بازی‌های سه‌بعدی.",
-      en: "Experience with Unreal Engine and Godot, focused on learning and developing 3D games."
+      fa: "تجربه یادگیری و توسعه بازی‌های تعاملی با فناوری‌های مختلف بازی‌سازی و موتورهای سه‌بعدی.",
+      en: "Learning and developing interactive games using different game development technologies and 3D engines."
     },
-    category:    { fa: "بازی‌سازی", en: "Game Development" },
-    tags:        ["Unreal Engine", "Godot", "Game Dev"],
-    color:       "project-color-one",
-    symbol:      "◈",
-    status:      "building",
-    link:        "",
-    image:       "",
-    featured:    false
+    category: { fa: "بازی‌سازی", en: "Game Development" },
+    tags: ["Unreal Engine", "Godot", "Game Dev"],
+    color: "project-color-one",
+    symbol: "🎮",
+    status: "building",
+    link: "",
+    image: "",
+    featured: false
   },
 
-  /* 05 — Talayedaran water polo (live site) */
+  /* 08 — Talayedaran Water Polo */
   {
-    title:       { fa: "طلایه‌داران — واترپلو", en: "Talayedaran — Water Polo" },
+    title: { fa: "طلایه‌داران — واترپلو", en: "Talayedaran — Water Polo" },
     description: {
-      fa: "وب‌سایت اختصاصی ورزش واترپلو با طراحی مدرن و تجربه کاربری روان؛ شامل معرفی تیم، مسابقات و اطلاعات مرتبط با واترپلو.",
-      en: "A dedicated water polo website with modern design and smooth user experience, featuring team profiles, competitions and related information."
+      fa: "وب‌سایت اختصاصی ورزش واترپلو با معرفی تیم، مسابقات و اطلاعات مرتبط با این ورزش.",
+      en: "A dedicated water polo website featuring team information, competitions and related content."
     },
-    category:    { fa: "ورزش و طراحی وب", en: "Sports & Web Design" },
-    tags:        ["Next.js", "Web Design", "Sports"],
-    color:       "project-color-two",
-    symbol:      "↗",
-    status:      "completed",
-    link:        "https://talaedaran.vercel.app/",
-    image:       "",
-    featured:    false
+    category: { fa: "ورزش و طراحی وب", en: "Sports & Web Design" },
+    tags: ["Next.js", "Web Design", "Sports"],
+    color: "project-color-two",
+    symbol: "↗",
+    status: "completed",
+    link: "https://talaedaran.vercel.app/",
+    image: "",
+    featured: false
   },
 
-  /* 06 — B&B CITY */
+  /* 09 — B&B CITY */
   {
-    title:       { fa: "B&B CITY", en: "B&B CITY" },
+    title: { fa: "B&B CITY", en: "B&B CITY" },
     description: {
-      fa: "پروژه ساخت یک شهر سه‌بعدی تعاملی با محیط شهری، شخصیت‌ها و سیستم‌های مختلف. توسعه با Babylon.js و فناوری‌های وب.",
-      en: "An interactive 3D city project with urban environments, characters and different systems, developed with Babylon.js and web technologies."
+      fa: "پروژه ساخت یک شهر سه‌بعدی تعاملی با محیط شهری، شخصیت‌ها و سیستم‌های مختلف با استفاده از Babylon.js.",
+      en: "An interactive 3D city project featuring urban environments, characters and various systems, developed with Babylon.js."
     },
-    category:    { fa: "بازی و شبیه‌سازی سه‌بعدی", en: "3D Game & Simulation" },
-    tags:        ["Babylon.js", "JavaScript", "3D Game"],
-    color:       "project-color-three",
-    symbol:      "🏙",
-    status:      "building",
-    link:        "",
-    image:       "",
-    featured:    true
+    category: { fa: "بازی و شبیه‌سازی سه‌بعدی", en: "3D Game & Simulation" },
+    tags: ["Babylon.js", "JavaScript", "3D"],
+    color: "project-color-three",
+    symbol: "🏙",
+    status: "building",
+    link: "",
+    image: "",
+    featured: false
   },
 
-  /* 07 — B&B FRONTIER */
+  /* 10 — B&B FRONTIER */
   {
-    title:       { fa: "B&B FRONTIER", en: "B&B FRONTIER" },
+    title: { fa: "B&B FRONTIER", en: "B&B FRONTIER" },
     description: {
-      fa: "پروژه‌ای برای ساخت یک تجربه بازی تعاملی با دنیایی قابل گسترش.",
-      en: "A project focused on creating an interactive gaming experience in an expandable world."
+      fa: "پروژه بازی تعاملی با هدف ایجاد دنیایی قابل گسترش و تجربه‌های متنوع بازی.",
+      en: "An interactive game project focused on creating an expandable world and diverse gameplay experiences."
     },
-    category:    { fa: "بازی و سرگرمی", en: "Gaming & Entertainment" },
-    tags:        ["JavaScript", "HTML", "Game Dev"],
-    color:       "project-color-one",
-    symbol:      "✧",
-    status:      "building",
-    link:        "",
-    image:       "",
-    featured:    true
+    category: { fa: "بازی و سرگرمی", en: "Gaming & Entertainment" },
+    tags: ["JavaScript", "HTML5", "Game Dev"],
+    color: "project-color-one",
+    symbol: "✧",
+    status: "building",
+    link: "",
+    image: "",
+    featured: false
   }
 
 ];
