@@ -2555,7 +2555,12 @@ html[data-page="news-item"] .news-attachment-size { color: #898989; font-size: 1
             reviewing: ["در حال بررسی", "Under review"]
         };
         function statusPair(st) { return STATUS[st] || [st || "—", st || "—"]; }
-        function attr(pair) { return ' data-fa="' + h(pair[0]) + '" data-en="' + h(pair[1]) + '"'; }
+        function attr(pair) {
+            pair = pair || {};
+            var fa = Array.isArray(pair) ? pair[0] : pair.fa;
+            var en = Array.isArray(pair) ? pair[1] : pair.en;
+            return ' data-fa="' + h(fa || "") + '" data-en="' + h(en || "") + '"';
+        }
         function card(p, i) {
             var num = (i + 1 < 10 ? "0" : "") + (i + 1);
             var color = /^project-color-(one|two|three)$/.test(p.color || "") ? p.color : "project-color-one";

@@ -1,4 +1,3 @@
-
 /* ==========================================================================
    B&B STUDIO — projects.js
    Official Project Showcase
