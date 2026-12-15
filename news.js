@@ -40,5 +40,27 @@ const NEWS_ITEMS = [
     image: "",
     link: "#post-1"
   }
+   
+/* 2 — Google AI Pro Celebration Championship */
+{
+  id: 2,
+  title: {
+    fa: "🏆 مسابقات ویژه B&B Studio به مناسبت خرید Google AI Pro",
+    en: "🏆 B&B Studio Championship — Google AI Pro Celebration"
+  },
+  date: "2026-12-15",
+  description: {
+    fa: "به مناسبت خرید Google AI Pro، مسابقات ویژه B&B Studio برگزار می‌شود! برای شرکت در مسابقه، فقط کافی است نام خود را در کامنت همین پیام بنویسید. قهرمان مسابقات برنده یک محصول ساخت بازی 2D و ۹۶٪ تخفیف ویژه ساخت بازی 3D خواهد شد.",
+    en: "To celebrate the purchase of Google AI Pro, B&B Studio is launching a special championship! To participate, simply write your name in the comments of the announcement. The champion will win a 2D game development product and a special 96% discount on 3D game development."
+  },
+  body: {
+    fa: "<h2>🏆 مسابقات ویژه B&B Studio</h2><p>به مناسبت خرید Google AI Pro، یک دوره مسابقات هیجان‌انگیز در B&B Studio برگزار می‌شود.</p><h3>🎮 نحوه شرکت</h3><p>شرکت در مسابقه بسیار ساده است! فقط کافی است نام خود را در کامنت همین پیام بنویسید.</p><h3>🎯 مراحل مسابقه</h3><ul><li>تقسیم شرکت‌کنندگان به ۴ گروه با چرخانه</li><li>برگزاری مراحل حذفی</li><li>رسیدن به ۴ نفر نهایی</li><li>دو مرحله چرخانه برای تعیین فینالیست‌ها</li><li>دویل نهایی برای مشخص شدن قهرمان</li></ul><h3>🎁 جوایز قهرمان</h3><ul><li>🥇 یک محصول ساخت بازی 2D</li><li>🔥 ۹۶٪ تخفیف ویژه ساخت بازی 3D</li></ul><p><strong>📢 فقط اسم خود را در کامنت همین پیام بنویسید تا وارد مسابقه شوید!</strong></p><p>🚀 منتظر رقابت جذاب شما هستیم!</p><p><strong>B&B Studio | ایده‌ها را واقعی می‌کنیم</strong></p>",
+    en: "<h2>🏆 B&B Studio Special Championship</h2><p>To celebrate the purchase of Google AI Pro, B&B Studio is organizing an exciting championship.</p><h3>🎮 How to Participate</h3><p>Participation is simple! Just write your name in the comments of this announcement.</p><h3>🎯 Competition Stages</h3><ul><li>Participants are divided into 4 groups using a spinning wheel.</li><li>Elimination rounds take place.</li><li>The final 4 participants are selected.</li><li>Two spinning-wheel rounds determine the finalists.</li><li>A final duel decides the champion.</li></ul><h3>🎁 Champion's Prizes</h3><ul><li>🥇 One 2D game development product</li><li>🔥 A special 96% discount on 3D game development</li></ul><p><strong>📢 Simply write your name in the comments of this announcement to enter!</strong></p><p>🚀 We look forward to an exciting competition!</p><p><strong>B&B Studio | We turn ideas into reality</strong></p>"
+  },
+  image: "",
+  link: "#post-2"
+}
+
 
 ];
+
